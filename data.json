@@ -41222,25 +41222,25 @@
       "wellness": {
         "date": "2026-11-30",
         "sleep": {
-          "score": null,
-          "duration_hrs": null,
-          "deep_hrs": null,
-          "rem_hrs": null,
-          "light_hrs": null,
-          "awake_hrs": null
+          "score": 29,
+          "duration_hrs": 3.23,
+          "deep_hrs": 0.08,
+          "rem_hrs": 0.0,
+          "light_hrs": 3.15,
+          "awake_hrs": 1.32
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 50,
           "last_night": null,
-          "5min_high": null,
-          "status": null
+          "5min_high": 65,
+          "status": "UNBALANCED"
         },
         "body_battery": {
-          "charged": null,
-          "drained": null
+          "charged": 13,
+          "drained": 19
         },
         "avg_stress": null,
-        "resting_hr": null
+        "resting_hr": 58.0
       },
       "activities": []
     }

@@ -41365,17 +41365,17 @@
           "awake_hrs": null
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 49,
           "last_night": null,
           "5min_high": null,
-          "status": null
+          "status": "UNBALANCED"
         },
         "body_battery": {
-          "charged": null,
-          "drained": null
+          "charged": 0,
+          "drained": 0
         },
         "avg_stress": null,
-        "resting_hr": null
+        "resting_hr": 58.0
       },
       "activities": []
     }

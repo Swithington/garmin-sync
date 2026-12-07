@@ -41419,17 +41419,17 @@
           "awake_hrs": null
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 46,
           "last_night": null,
           "5min_high": null,
-          "status": null
+          "status": "LOW"
         },
         "body_battery": {
           "charged": 0,
-          "drained": 7
+          "drained": 31
         },
         "avg_stress": null,
-        "resting_hr": 59.0
+        "resting_hr": 58.0
       },
       "activities": []
     }

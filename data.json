@@ -41452,11 +41452,11 @@
           "status": null
         },
         "body_battery": {
-          "charged": 10,
-          "drained": 0
+          "charged": 52,
+          "drained": 4
         },
         "avg_stress": null,
-        "resting_hr": 59.0
+        "resting_hr": 55.0
       },
       "activities": []
     }

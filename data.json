@@ -41690,27 +41690,113 @@
       "wellness": {
         "date": "2026-12-11",
         "sleep": {
-          "score": null,
-          "duration_hrs": null,
-          "deep_hrs": null,
-          "rem_hrs": null,
-          "light_hrs": null,
-          "awake_hrs": null
+          "score": 76,
+          "duration_hrs": 6.52,
+          "deep_hrs": 1.45,
+          "rem_hrs": 0.77,
+          "light_hrs": 4.3,
+          "awake_hrs": 0.28
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 45,
           "last_night": null,
-          "5min_high": null,
-          "status": null
+          "5min_high": 86,
+          "status": "LOW"
         },
         "body_battery": {
-          "charged": 55,
-          "drained": 3
+          "charged": 57,
+          "drained": 17
         },
         "avg_stress": null,
         "resting_hr": 56.0
       },
-      "activities": []
+      "activities": [
+        {
+          "activity_id": 25360249668,
+          "name": "Hillingdon Running",
+          "type": "running",
+          "distance_km": 4.69,
+          "duration": "29:24",
+          "avg_hr": 158.0,
+          "max_hr": 184.0,
+          "avg_pace_min_km": "6:16",
+          "elevation_gain_m": 41.80703163146973,
+          "training_effect": 3.0999999046325684,
+          "vo2max": 50.0,
+          "calories": 394.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 2.2,
+            "zone_3_mins": 18.9,
+            "zone_4_mins": 7.8,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": 6.3,
+            "humidity_pct": 86,
+            "wind_kph": 6.4,
+            "weather_desc": "Partly cloudy"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:26",
+              "pace_min_km": "6:26",
+              "avg_hr": 142.0,
+              "max_hr": 160.0,
+              "avg_cadence": 161.203125,
+              "elevation_gain": 6.75
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:40",
+              "pace_min_km": "6:40",
+              "avg_hr": 154.0,
+              "max_hr": 160.0,
+              "avg_cadence": 165.5625,
+              "elevation_gain": 7.08
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:26",
+              "pace_min_km": "6:26",
+              "avg_hr": 164.0,
+              "max_hr": 170.0,
+              "avg_cadence": 168.9375,
+              "elevation_gain": 13.36
+            },
+            {
+              "split_number": 4,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:07",
+              "pace_min_km": "6:07",
+              "avg_hr": 163.0,
+              "max_hr": 172.0,
+              "avg_cadence": 167.09375,
+              "elevation_gain": 9.75
+            },
+            {
+              "split_number": 5,
+              "split_type": "lap",
+              "distance_km": 0.689,
+              "duration": "3:45",
+              "pace_min_km": "5:27",
+              "avg_hr": 172.0,
+              "max_hr": 184.0,
+              "avg_cadence": 166.984375,
+              "elevation_gain": 4.86
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -41934,13 +41934,77 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 64,
-          "drained": 2
+          "charged": 66,
+          "drained": 36
         },
         "avg_stress": null,
         "resting_hr": 54.0
       },
-      "activities": []
+      "activities": [
+        {
+          "activity_id": 25389842512,
+          "name": "Hillingdon Running",
+          "type": "running",
+          "distance_km": 2.85,
+          "duration": "17:10",
+          "avg_hr": 168.0,
+          "max_hr": 184.0,
+          "avg_pace_min_km": "6:01",
+          "elevation_gain_m": 18.521377563476562,
+          "training_effect": 3.0,
+          "vo2max": 49.0,
+          "calories": 246.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 0.5,
+            "zone_3_mins": 2.3,
+            "zone_4_mins": 13.7,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": 8.5,
+            "humidity_pct": 91,
+            "wind_kph": 12.8,
+            "weather_desc": "Partly cloudy"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:11",
+              "pace_min_km": "6:11",
+              "avg_hr": 154.0,
+              "max_hr": 172.0,
+              "avg_cadence": 162.203125,
+              "elevation_gain": 2.67
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:55",
+              "pace_min_km": "5:55",
+              "avg_hr": 172.0,
+              "max_hr": 177.0,
+              "avg_cadence": 170.0625,
+              "elevation_gain": 5.57
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 0.855,
+              "duration": "5:04",
+              "pace_min_km": "5:55",
+              "avg_hr": 179.0,
+              "max_hr": 184.0,
+              "avg_cadence": 169.40625,
+              "elevation_gain": 10.28
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -41942,6 +41942,69 @@
       },
       "activities": [
         {
+          "activity_id": 25394414955,
+          "name": "Hillingdon Running",
+          "type": "running",
+          "distance_km": 2.86,
+          "duration": "16:46",
+          "avg_hr": 164.0,
+          "max_hr": 177.0,
+          "avg_pace_min_km": "5:52",
+          "elevation_gain_m": 11.224298477172852,
+          "training_effect": 3.0,
+          "vo2max": 49.0,
+          "calories": 235.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 0.3,
+            "zone_3_mins": 3.7,
+            "zone_4_mins": 11.9,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": 10.6,
+            "humidity_pct": 85,
+            "wind_kph": 14.3,
+            "weather_desc": "Overcast"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:56",
+              "pace_min_km": "5:56",
+              "avg_hr": 150.0,
+              "max_hr": 170.0,
+              "avg_cadence": 158.65625,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:47",
+              "pace_min_km": "5:47",
+              "avg_hr": 171.0,
+              "max_hr": 176.0,
+              "avg_cadence": 164.34375,
+              "elevation_gain": 9.14
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 0.861,
+              "duration": "5:02",
+              "pace_min_km": "5:51",
+              "avg_hr": 172.0,
+              "max_hr": 177.0,
+              "avg_cadence": 165.890625,
+              "elevation_gain": 2.08
+            }
+          ]
+        },
+        {
           "activity_id": 25389842512,
           "name": "Hillingdon Running",
           "type": "running",

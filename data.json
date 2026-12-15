@@ -41508,10 +41508,10 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 11.2,
-            "humidity_pct": 91,
-            "wind_kph": 15.1,
-            "weather_desc": "Overcast"
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
           },
           "splits": [
             {
@@ -41593,10 +41593,10 @@
             "zone_5_mins": 0.4
           },
           "weather": {
-            "temp_c": 10.5,
-            "humidity_pct": 92,
-            "wind_kph": 15.7,
-            "weather_desc": "Overcast"
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
           },
           "splits": [
             {
@@ -41733,10 +41733,10 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 3.3,
-            "humidity_pct": 83,
-            "wind_kph": 5.7,
-            "weather_desc": "Clear"
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
           },
           "splits": [
             {
@@ -41796,10 +41796,10 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 5.5,
-            "humidity_pct": 85,
-            "wind_kph": 6.1,
-            "weather_desc": "Partly cloudy"
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
           },
           "splits": [
             {
@@ -42026,10 +42026,10 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 8.5,
-            "humidity_pct": 91,
-            "wind_kph": 12.8,
-            "weather_desc": "Partly cloudy"
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
           },
           "splits": [
             {
@@ -42089,12 +42089,76 @@
         },
         "body_battery": {
           "charged": 58,
-          "drained": 0
+          "drained": 11
         },
         "avg_stress": null,
         "resting_hr": 55.0
       },
-      "activities": []
+      "activities": [
+        {
+          "activity_id": 25400443367,
+          "name": "Hillingdon Running",
+          "type": "running",
+          "distance_km": 2.85,
+          "duration": "16:42",
+          "avg_hr": 160.0,
+          "max_hr": 181.0,
+          "avg_pace_min_km": "5:52",
+          "elevation_gain_m": 21.632753372192383,
+          "training_effect": 2.9000000953674316,
+          "vo2max": 49.0,
+          "calories": 230.0,
+          "hr_drift_pct": -0.6,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 1.7,
+            "zone_3_mins": 5.9,
+            "zone_4_mins": 8.6,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:17",
+              "pace_min_km": "6:17",
+              "avg_hr": 142.0,
+              "max_hr": 156.0,
+              "avg_cadence": 161.15625,
+              "elevation_gain": 7.47
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:41",
+              "pace_min_km": "5:41",
+              "avg_hr": 167.0,
+              "max_hr": 174.0,
+              "avg_cadence": 169.421875,
+              "elevation_gain": 3.26
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 0.845,
+              "duration": "4:44",
+              "pace_min_km": "5:36",
+              "avg_hr": 176.0,
+              "max_hr": 181.0,
+              "avg_cadence": 168.53125,
+              "elevation_gain": 10.91
+            }
+          ]
+        }
+      ]
     }
   }
 }

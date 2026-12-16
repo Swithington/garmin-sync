@@ -41733,7 +41733,7 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 3.3,
+            "temp_c": 3.1,
             "humidity_pct": 83,
             "wind_kph": 5.7,
             "weather_desc": "Clear"
@@ -41796,7 +41796,7 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 5.5,
+            "temp_c": 5.4,
             "humidity_pct": 85,
             "wind_kph": 6.1,
             "weather_desc": "Partly cloudy"
@@ -41963,7 +41963,7 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 10.6,
+            "temp_c": 10.4,
             "humidity_pct": 85,
             "wind_kph": 14.3,
             "weather_desc": "Overcast"
@@ -42026,7 +42026,7 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 8.5,
+            "temp_c": 8.4,
             "humidity_pct": 91,
             "wind_kph": 12.8,
             "weather_desc": "Partly cloudy"
@@ -42180,7 +42180,7 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 11.7,
+            "temp_c": 11.6,
             "humidity_pct": 91,
             "wind_kph": 15.5,
             "weather_desc": "Overcast"
@@ -42242,13 +42242,140 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 71,
-          "drained": 4
+          "charged": 72,
+          "drained": 40
         },
         "avg_stress": null,
         "resting_hr": 53.0
       },
-      "activities": []
+      "activities": [
+        {
+          "activity_id": 25416389583,
+          "name": "Hillingdon Running",
+          "type": "running",
+          "distance_km": 2.73,
+          "duration": "15:20",
+          "avg_hr": 166.0,
+          "max_hr": 187.0,
+          "avg_pace_min_km": "5:37",
+          "elevation_gain_m": 11.813756942749023,
+          "training_effect": 3.0,
+          "vo2max": 49.0,
+          "calories": 221.0,
+          "hr_drift_pct": 0.6,
+          "hr_zones": {
+            "zone_1_mins": 0.7,
+            "zone_2_mins": 1.4,
+            "zone_3_mins": 0.8,
+            "zone_4_mins": 11.9,
+            "zone_5_mins": 0.5
+          },
+          "weather": {
+            "temp_c": 10.6,
+            "humidity_pct": 93,
+            "wind_kph": 21.2,
+            "weather_desc": "Drizzle"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:37",
+              "pace_min_km": "5:37",
+              "avg_hr": 155.0,
+              "max_hr": 177.0,
+              "avg_cadence": 158.921875,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:41",
+              "pace_min_km": "5:41",
+              "avg_hr": 174.0,
+              "max_hr": 180.0,
+              "avg_cadence": 164.28125,
+              "elevation_gain": 7.45
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 0.732,
+              "duration": "4:02",
+              "pace_min_km": "5:31",
+              "avg_hr": 172.0,
+              "max_hr": 187.0,
+              "avg_cadence": 165.0625,
+              "elevation_gain": 4.36
+            }
+          ]
+        },
+        {
+          "activity_id": 25411472156,
+          "name": "Hillingdon Running",
+          "type": "running",
+          "distance_km": 2.84,
+          "duration": "16:31",
+          "avg_hr": 164.0,
+          "max_hr": 184.0,
+          "avg_pace_min_km": "5:49",
+          "elevation_gain_m": 20.163509368896484,
+          "training_effect": 3.0,
+          "vo2max": 49.0,
+          "calories": 233.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 0.6,
+            "zone_3_mins": 6.4,
+            "zone_4_mins": 9.0,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": 10.7,
+            "humidity_pct": 90,
+            "wind_kph": 20.1,
+            "weather_desc": "Overcast"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:11",
+              "pace_min_km": "6:11",
+              "avg_hr": 150.0,
+              "max_hr": 163.0,
+              "avg_cadence": 161.125,
+              "elevation_gain": 1.9
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:37",
+              "pace_min_km": "5:37",
+              "avg_hr": 167.0,
+              "max_hr": 176.0,
+              "avg_cadence": 170.8125,
+              "elevation_gain": 6.81
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 0.841,
+              "duration": "4:43",
+              "pace_min_km": "5:37",
+              "avg_hr": 177.0,
+              "max_hr": 184.0,
+              "avg_cadence": 169.828125,
+              "elevation_gain": 11.46
+            }
+          ]
+        }
+      ]
     }
   }
 }

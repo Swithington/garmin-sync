@@ -42117,10 +42117,10 @@
             "zone_5_mins": 0.0
           },
           "weather": {
-            "temp_c": 12.2,
-            "humidity_pct": 89,
-            "wind_kph": 18.6,
-            "weather_desc": "Drizzle"
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
           },
           "splits": [
             {
@@ -42228,25 +42228,25 @@
       "wellness": {
         "date": "2026-12-16",
         "sleep": {
-          "score": null,
-          "duration_hrs": null,
-          "deep_hrs": null,
-          "rem_hrs": null,
-          "light_hrs": null,
-          "awake_hrs": null
+          "score": 84,
+          "duration_hrs": 7.07,
+          "deep_hrs": 1.18,
+          "rem_hrs": 1.38,
+          "light_hrs": 4.5,
+          "awake_hrs": 0.0
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 52,
           "last_night": null,
-          "5min_high": null,
-          "status": null
+          "5min_high": 88,
+          "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 18,
-          "drained": 0
+          "charged": 71,
+          "drained": 4
         },
         "avg_stress": null,
-        "resting_hr": 57.0
+        "resting_hr": 53.0
       },
       "activities": []
     }

@@ -42271,10 +42271,10 @@
             "zone_5_mins": 0.5
           },
           "weather": {
-            "temp_c": null,
-            "humidity_pct": null,
-            "wind_kph": null,
-            "weather_desc": ""
+            "temp_c": 9.3,
+            "humidity_pct": 96,
+            "wind_kph": 12.9,
+            "weather_desc": "Rain"
           },
           "splits": [
             {

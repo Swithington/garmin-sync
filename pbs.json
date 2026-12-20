@@ -37,10 +37,10 @@
    "kind": "time"
   },
   "fastest_marathon": {
-   "value": 15837.21875,
-   "display": "4:23:57",
-   "activity_id": 22996550245,
-   "achieved_on": "2026-05-24",
+   "value": 14315.0517578125,
+   "display": "3:58:35",
+   "activity_id": 25452882863,
+   "achieved_on": "2026-12-20",
    "kind": "time"
   },
   "longest_run": {
@@ -87,7 +87,7 @@
   },
   {
    "typeId": 16,
-   "value": 0.0
+   "value": 1.0
   }
  ]
 }

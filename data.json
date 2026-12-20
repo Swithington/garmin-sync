@@ -42478,12 +42478,516 @@
         },
         "body_battery": {
           "charged": 55,
-          "drained": 8
+          "drained": 78
         },
         "avg_stress": null,
         "resting_hr": 50.0
       },
-      "activities": []
+      "activities": [
+        {
+          "activity_id": 25452882863,
+          "name": "Portsmouth Running",
+          "type": "running",
+          "distance_km": 42.31,
+          "duration": "239:16",
+          "avg_hr": 173.0,
+          "max_hr": 188.0,
+          "avg_pace_min_km": "5:40",
+          "elevation_gain_m": 245.1354982368648,
+          "training_effect": 5.0,
+          "vo2max": 49.0,
+          "calories": 3357.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": 2.3,
+            "zone_2_mins": 2.6,
+            "zone_3_mins": 8.1,
+            "zone_4_mins": 221.6,
+            "zone_5_mins": 4.7
+          },
+          "weather": {
+            "temp_c": 6.2,
+            "humidity_pct": 92,
+            "wind_kph": 24.5,
+            "weather_desc": "Partly cloudy"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:43",
+              "pace_min_km": "5:43",
+              "avg_hr": 135.0,
+              "max_hr": 175.0,
+              "avg_cadence": 161.34375,
+              "elevation_gain": 3.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:45",
+              "pace_min_km": "5:45",
+              "avg_hr": 173.0,
+              "max_hr": 178.0,
+              "avg_cadence": 166.203125,
+              "elevation_gain": 2.71
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:13",
+              "pace_min_km": "6:13",
+              "avg_hr": 168.0,
+              "max_hr": 176.0,
+              "avg_cadence": 144.859375,
+              "elevation_gain": 5.57
+            },
+            {
+              "split_number": 4,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:37",
+              "pace_min_km": "5:37",
+              "avg_hr": 174.0,
+              "max_hr": 180.0,
+              "avg_cadence": 167.34375,
+              "elevation_gain": 4.09
+            },
+            {
+              "split_number": 5,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:37",
+              "pace_min_km": "5:37",
+              "avg_hr": 175.0,
+              "max_hr": 179.0,
+              "avg_cadence": 165.75,
+              "elevation_gain": 4.75
+            },
+            {
+              "split_number": 6,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:47",
+              "pace_min_km": "5:47",
+              "avg_hr": 173.0,
+              "max_hr": 177.0,
+              "avg_cadence": 166.09375,
+              "elevation_gain": 6.11
+            },
+            {
+              "split_number": 7,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:41",
+              "pace_min_km": "5:41",
+              "avg_hr": 170.0,
+              "max_hr": 177.0,
+              "avg_cadence": 167.0625,
+              "elevation_gain": 7.3
+            },
+            {
+              "split_number": 8,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:37",
+              "pace_min_km": "5:37",
+              "avg_hr": 174.0,
+              "max_hr": 178.0,
+              "avg_cadence": 167.03125,
+              "elevation_gain": 3.08
+            },
+            {
+              "split_number": 9,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:31",
+              "pace_min_km": "5:31",
+              "avg_hr": 172.0,
+              "max_hr": 176.0,
+              "avg_cadence": 166.8125,
+              "elevation_gain": 10.14
+            },
+            {
+              "split_number": 10,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:31",
+              "pace_min_km": "5:31",
+              "avg_hr": 170.0,
+              "max_hr": 176.0,
+              "avg_cadence": 169.21875,
+              "elevation_gain": 3.06
+            },
+            {
+              "split_number": 11,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:34",
+              "pace_min_km": "5:34",
+              "avg_hr": 173.0,
+              "max_hr": 176.0,
+              "avg_cadence": 167.0625,
+              "elevation_gain": 3.3
+            },
+            {
+              "split_number": 12,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:32",
+              "pace_min_km": "5:32",
+              "avg_hr": 172.0,
+              "max_hr": 174.0,
+              "avg_cadence": 166.796875,
+              "elevation_gain": 13.65
+            },
+            {
+              "split_number": 13,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:49",
+              "pace_min_km": "5:49",
+              "avg_hr": 168.0,
+              "max_hr": 176.0,
+              "avg_cadence": 166.125,
+              "elevation_gain": 11.23
+            },
+            {
+              "split_number": 14,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:55",
+              "pace_min_km": "5:55",
+              "avg_hr": 165.0,
+              "max_hr": 172.0,
+              "avg_cadence": 163.25,
+              "elevation_gain": 1.02
+            },
+            {
+              "split_number": 15,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:34",
+              "pace_min_km": "5:34",
+              "avg_hr": 173.0,
+              "max_hr": 177.0,
+              "avg_cadence": 165.59375,
+              "elevation_gain": 9.22
+            },
+            {
+              "split_number": 16,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:36",
+              "pace_min_km": "5:36",
+              "avg_hr": 172.0,
+              "max_hr": 176.0,
+              "avg_cadence": 166.953125,
+              "elevation_gain": 8.17
+            },
+            {
+              "split_number": 17,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:33",
+              "pace_min_km": "5:33",
+              "avg_hr": 171.0,
+              "max_hr": 178.0,
+              "avg_cadence": 166.9375,
+              "elevation_gain": 8.87
+            },
+            {
+              "split_number": 18,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:31",
+              "pace_min_km": "5:31",
+              "avg_hr": 170.0,
+              "max_hr": 175.0,
+              "avg_cadence": 166.953125,
+              "elevation_gain": 2.72
+            },
+            {
+              "split_number": 19,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:34",
+              "pace_min_km": "5:34",
+              "avg_hr": 171.0,
+              "max_hr": 175.0,
+              "avg_cadence": 166.625,
+              "elevation_gain": 8.28
+            },
+            {
+              "split_number": 20,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:31",
+              "pace_min_km": "5:31",
+              "avg_hr": 170.0,
+              "max_hr": 173.0,
+              "avg_cadence": 168.1875,
+              "elevation_gain": 4.07
+            },
+            {
+              "split_number": 21,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:31",
+              "pace_min_km": "5:31",
+              "avg_hr": 171.0,
+              "max_hr": 176.0,
+              "avg_cadence": 167.65625,
+              "elevation_gain": 6.6
+            },
+            {
+              "split_number": 22,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:36",
+              "pace_min_km": "5:36",
+              "avg_hr": 175.0,
+              "max_hr": 178.0,
+              "avg_cadence": 166.046875,
+              "elevation_gain": 6.41
+            },
+            {
+              "split_number": 23,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:32",
+              "pace_min_km": "5:32",
+              "avg_hr": 174.0,
+              "max_hr": 177.0,
+              "avg_cadence": 168.6875,
+              "elevation_gain": 4.48
+            },
+            {
+              "split_number": 24,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:37",
+              "pace_min_km": "5:37",
+              "avg_hr": 172.0,
+              "max_hr": 174.0,
+              "avg_cadence": 168.546875,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 25,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:52",
+              "pace_min_km": "5:52",
+              "avg_hr": 172.0,
+              "max_hr": 174.0,
+              "avg_cadence": 168.0625,
+              "elevation_gain": 3.74
+            },
+            {
+              "split_number": 26,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:32",
+              "pace_min_km": "5:32",
+              "avg_hr": 169.0,
+              "max_hr": 175.0,
+              "avg_cadence": 169.984375,
+              "elevation_gain": 6.58
+            },
+            {
+              "split_number": 27,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:41",
+              "pace_min_km": "5:41",
+              "avg_hr": 172.0,
+              "max_hr": 175.0,
+              "avg_cadence": 170.015625,
+              "elevation_gain": 9.13
+            },
+            {
+              "split_number": 28,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:33",
+              "pace_min_km": "5:33",
+              "avg_hr": 174.0,
+              "max_hr": 178.0,
+              "avg_cadence": 170.390625,
+              "elevation_gain": 4.27
+            },
+            {
+              "split_number": 29,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:47",
+              "pace_min_km": "5:47",
+              "avg_hr": 175.0,
+              "max_hr": 180.0,
+              "avg_cadence": 165.328125,
+              "elevation_gain": 5.41
+            },
+            {
+              "split_number": 30,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:46",
+              "pace_min_km": "5:46",
+              "avg_hr": 176.0,
+              "max_hr": 180.0,
+              "avg_cadence": 169.296875,
+              "elevation_gain": 3.14
+            },
+            {
+              "split_number": 31,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:34",
+              "pace_min_km": "5:34",
+              "avg_hr": 177.0,
+              "max_hr": 179.0,
+              "avg_cadence": 168.0,
+              "elevation_gain": 9.61
+            },
+            {
+              "split_number": 32,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:44",
+              "pace_min_km": "5:44",
+              "avg_hr": 176.0,
+              "max_hr": 180.0,
+              "avg_cadence": 169.9375,
+              "elevation_gain": 14.7
+            },
+            {
+              "split_number": 33,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:30",
+              "pace_min_km": "5:30",
+              "avg_hr": 176.0,
+              "max_hr": 179.0,
+              "avg_cadence": 172.265625,
+              "elevation_gain": 3.44
+            },
+            {
+              "split_number": 34,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:38",
+              "pace_min_km": "5:38",
+              "avg_hr": 178.0,
+              "max_hr": 181.0,
+              "avg_cadence": 171.4375,
+              "elevation_gain": 0.62
+            },
+            {
+              "split_number": 35,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:41",
+              "pace_min_km": "5:41",
+              "avg_hr": 177.0,
+              "max_hr": 179.0,
+              "avg_cadence": 171.328125,
+              "elevation_gain": 9.9
+            },
+            {
+              "split_number": 36,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:38",
+              "pace_min_km": "5:38",
+              "avg_hr": 178.0,
+              "max_hr": 181.0,
+              "avg_cadence": 171.1875,
+              "elevation_gain": 3.76
+            },
+            {
+              "split_number": 37,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:38",
+              "pace_min_km": "5:38",
+              "avg_hr": 180.0,
+              "max_hr": 184.0,
+              "avg_cadence": 171.234375,
+              "elevation_gain": 8.54
+            },
+            {
+              "split_number": 38,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:40",
+              "pace_min_km": "5:40",
+              "avg_hr": 182.0,
+              "max_hr": 184.0,
+              "avg_cadence": 171.8125,
+              "elevation_gain": 10.35
+            },
+            {
+              "split_number": 39,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:44",
+              "pace_min_km": "5:44",
+              "avg_hr": 181.0,
+              "max_hr": 184.0,
+              "avg_cadence": 171.203125,
+              "elevation_gain": 4.87
+            },
+            {
+              "split_number": 40,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:54",
+              "pace_min_km": "5:54",
+              "avg_hr": 183.0,
+              "max_hr": 186.0,
+              "avg_cadence": 170.453125,
+              "elevation_gain": 4.32
+            },
+            {
+              "split_number": 41,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:53",
+              "pace_min_km": "5:53",
+              "avg_hr": 182.0,
+              "max_hr": 185.0,
+              "avg_cadence": 172.03125,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 42,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:29",
+              "pace_min_km": "5:29",
+              "avg_hr": 185.0,
+              "max_hr": 188.0,
+              "avg_cadence": 174.390625,
+              "elevation_gain": 1.96
+            },
+            {
+              "split_number": 43,
+              "split_type": "lap",
+              "distance_km": 0.311,
+              "duration": "1:37",
+              "pace_min_km": "5:11",
+              "avg_hr": 186.0,
+              "max_hr": 188.0,
+              "avg_cadence": 173.578125,
+              "elevation_gain": 2.96
+            }
+          ]
+        }
+      ]
     }
   }
 }

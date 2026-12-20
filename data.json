@@ -42450,8 +42450,8 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 77,
-          "drained": 28
+          "charged": 81,
+          "drained": 30
         },
         "avg_stress": null,
         "resting_hr": 55.0
@@ -42463,25 +42463,25 @@
       "wellness": {
         "date": "2026-12-20",
         "sleep": {
-          "score": null,
-          "duration_hrs": null,
-          "deep_hrs": null,
-          "rem_hrs": null,
-          "light_hrs": null,
-          "awake_hrs": null
+          "score": 80,
+          "duration_hrs": 6.9,
+          "deep_hrs": 0.72,
+          "rem_hrs": 2.07,
+          "light_hrs": 4.12,
+          "awake_hrs": 0.0
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 55,
           "last_night": null,
-          "5min_high": null,
-          "status": null
+          "5min_high": 77,
+          "status": "BALANCED"
         },
         "body_battery": {
-          "charged": null,
-          "drained": null
+          "charged": 54,
+          "drained": 4
         },
         "avg_stress": null,
-        "resting_hr": null
+        "resting_hr": 50.0
       },
       "activities": []
     }

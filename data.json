@@ -42477,8 +42477,8 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 55,
-          "drained": 78
+          "charged": 56,
+          "drained": 79
         },
         "avg_stress": null,
         "resting_hr": 50.0
@@ -42506,10 +42506,10 @@
             "zone_5_mins": 4.7
           },
           "weather": {
-            "temp_c": 6.2,
-            "humidity_pct": 92,
-            "wind_kph": 24.5,
-            "weather_desc": "Partly cloudy"
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
           },
           "splits": [
             {

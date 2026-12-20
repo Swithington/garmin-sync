@@ -42478,7 +42478,7 @@
         },
         "body_battery": {
           "charged": 56,
-          "drained": 79
+          "drained": 84
         },
         "avg_stress": null,
         "resting_hr": 50.0

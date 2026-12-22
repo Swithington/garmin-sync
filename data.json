@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-21",
-    "total_days": 524,
+    "updated_at": "2026-12-22",
+    "total_days": 525,
     "first_date": "2025-07-16",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-22"
   },
   "days": {
     "2025-07-16": {
@@ -43009,10 +43009,37 @@
         },
         "body_battery": {
           "charged": 55,
-          "drained": 19
+          "drained": 43
         },
         "avg_stress": null,
         "resting_hr": 56.0
+      },
+      "activities": []
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "wellness": {
+        "date": "2026-12-22",
+        "sleep": {
+          "score": null,
+          "duration_hrs": null,
+          "deep_hrs": null,
+          "rem_hrs": null,
+          "light_hrs": null,
+          "awake_hrs": null
+        },
+        "hrv": {
+          "weekly_avg": null,
+          "last_night": null,
+          "5min_high": null,
+          "status": null
+        },
+        "body_battery": {
+          "charged": null,
+          "drained": null
+        },
+        "avg_stress": null,
+        "resting_hr": null
       },
       "activities": []
     }

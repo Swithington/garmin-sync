@@ -43062,8 +43062,8 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 61,
-          "drained": 25
+          "charged": 62,
+          "drained": 55
         },
         "avg_stress": null,
         "resting_hr": 51.0

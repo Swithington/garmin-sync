@@ -43063,7 +43063,7 @@
         },
         "body_battery": {
           "charged": 62,
-          "drained": 55
+          "drained": 69
         },
         "avg_stress": null,
         "resting_hr": 51.0
@@ -43089,11 +43089,11 @@
           "status": null
         },
         "body_battery": {
-          "charged": null,
-          "drained": null
+          "charged": 0,
+          "drained": 4
         },
         "avg_stress": null,
-        "resting_hr": null
+        "resting_hr": 58.0
       },
       "activities": []
     }

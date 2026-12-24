@@ -43075,25 +43075,25 @@
       "wellness": {
         "date": "2026-12-24",
         "sleep": {
-          "score": null,
-          "duration_hrs": null,
-          "deep_hrs": null,
-          "rem_hrs": null,
-          "light_hrs": null,
-          "awake_hrs": null
+          "score": 74,
+          "duration_hrs": 5.93,
+          "deep_hrs": 1.4,
+          "rem_hrs": 0.97,
+          "light_hrs": 3.57,
+          "awake_hrs": 0.1
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 55,
           "last_night": null,
-          "5min_high": null,
-          "status": null
+          "5min_high": 84,
+          "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 0,
+          "charged": 59,
           "drained": 4
         },
         "avg_stress": null,
-        "resting_hr": 58.0
+        "resting_hr": 55.0
       },
       "activities": []
     }

@@ -43170,8 +43170,8 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 56,
-          "drained": 28
+          "charged": 58,
+          "drained": 29
         },
         "avg_stress": null,
         "resting_hr": 55.0

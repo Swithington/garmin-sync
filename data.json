@@ -43210,22 +43210,22 @@
       "wellness": {
         "date": "2026-12-29",
         "sleep": {
-          "score": null,
-          "duration_hrs": null,
-          "deep_hrs": null,
-          "rem_hrs": null,
-          "light_hrs": null,
-          "awake_hrs": null
+          "score": 56,
+          "duration_hrs": 4.95,
+          "deep_hrs": 1.55,
+          "rem_hrs": 0.27,
+          "light_hrs": 3.13,
+          "awake_hrs": 0.0
         },
         "hrv": {
-          "weekly_avg": null,
+          "weekly_avg": 51,
           "last_night": null,
-          "5min_high": null,
-          "status": null
+          "5min_high": 86,
+          "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 0,
-          "drained": 0
+          "charged": 25,
+          "drained": 1
         },
         "avg_stress": null,
         "resting_hr": 58.0

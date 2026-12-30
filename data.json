@@ -43224,8 +43224,8 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 25,
-          "drained": 15
+          "charged": 27,
+          "drained": 27
         },
         "avg_stress": null,
         "resting_hr": 58.0
@@ -43251,11 +43251,11 @@
           "status": null
         },
         "body_battery": {
-          "charged": null,
-          "drained": null
+          "charged": 31,
+          "drained": 0
         },
         "avg_stress": null,
-        "resting_hr": null
+        "resting_hr": 58.0
       },
       "activities": []
     }

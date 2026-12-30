@@ -43252,7 +43252,7 @@
         },
         "body_battery": {
           "charged": 31,
-          "drained": 0
+          "drained": 9
         },
         "avg_stress": null,
         "resting_hr": 58.0
